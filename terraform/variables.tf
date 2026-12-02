@@ -50,6 +50,8 @@ variable "cos_offers" {
 
   validation {
     condition = ((
+      var.cos_offers == null
+      ) || (
       var.cos_offers != null &&
       var.cos_offers.dashboard != null &&
       var.cos_offers.metrics != null &&
